@@ -1,0 +1,273 @@
+/* body {
+  margin: 0;
+  font-family: sans-serif;
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+  background-color: hsl(60, 8%, 70%);
+}
+#container {
+  border: 2px solid;
+  width: 350px;
+  background-color: hsla(0, 0%, 3%, 0.945);
+  border-radius: 5px;
+  padding: 20px;
+}
+
+#displayResult {
+  width: 100%;
+  box-sizing: border-box;
+  overflow: hidden;
+  padding: 20px;
+  font-size: 3em;
+  background-color: hsla(0, 0%, 3%, 0.825);
+  color: white;
+  /* border: 1px solid white; */
+/* }
+
+
+
+body {
+  margin: 0;
+  font-family: sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background-color: hsl(60, 8%, 70%);
+  min-height: 100vh;
+}
+
+#container {
+  width: 100%;
+  max-width: 400px;
+  background-color: hsla(0, 0%, 3%, 0.945);
+  border: 2px solid;
+  border-radius: 8px;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+#displayResult {
+  width: 100%;
+  overflow: hidden;
+  padding: 1em;
+  font-size: 2.5em;
+  background-color: hsla(0, 0%, 3%, 0.825);
+  color: white;
+  box-sizing: border-box;
+  text-align: right;
+}
+
+#cal-btns {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  padding: 10px 0;
+}
+
+button {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  border-radius: 50%;
+  border: none;
+  background-color: hsla(0, 0%, 0%, 0.726);
+  color: white;
+  font-size: 1.5em;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+#cal-btns .special-operators {
+  background-color: rgb(241, 160, 9);
+}
+#cal-btns .special-operators:hover {
+  background-color: rgb(252, 183, 26);
+}
+button:hover {
+  background-color: hsla(0, 0%, 0%, 0.184);
+}
+button:active {
+  background-color: hsla(0, 0%, 0%, 0.8);
+}
+
+body {
+  margin: 0;
+  font-family: sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background-color: hsl(60, 8%, 70%);
+  min-height: 100vh;
+}
+
+#container {
+  width: 100%;
+  max-width: 400px;
+  background-color: hsla(0, 0%, 3%, 0.945);
+  border: 2px solid;
+  border-radius: 8px;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+#displayResult {
+  width: 100%;
+  overflow: hidden;
+  padding: 1em;
+  font-size: 2.5em;
+  background-color: hsla(0, 0%, 3%, 0.825);
+  color: white;
+  box-sizing: border-box;
+  text-align: right;
+}
+
+#cal-btns {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  padding: 10px 0;
+}
+
+button {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  border-radius: 50%;
+  border: none;
+  background-color: hsla(0, 0%, 0%, 0.726);
+  color: white;
+  font-size: 1.5em;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+#cal-btns .special-operators {
+  background-color: rgb(241, 160, 9);
+}
+#cal-btns .special-operators:hover {
+  background-color: rgb(252, 183, 26);
+}
+button:hover {
+  background-color: hsla(0, 0%, 0%, 0.184);
+}
+button:active {
+  background-color: hsla(0, 0%, 0%, 0.8);
+}
+
+
+
+#cal-btns {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  padding: 10px;
+}
+
+button {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  border: none;
+  background-color: hsla(0, 0%, 0%, 0.726);
+  color: white;
+  font-size: xx-large;
+  cursor: pointer;
+}
+#cal-btns .special-operators {
+  background-color: rgb(241, 160, 9);
+}
+#cal-btns .special-operators:hover {
+  background-color: rgb(252, 183, 26);
+}
+button:hover {
+  background-color: hsla(0, 0%, 0%, 0.184);
+}
+button:active {
+  background-color: hsla(0, 0%, 0%, 2.184);
+} */
+
+body {
+  margin: 0;
+  font-family: sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background-color: hsla(0, 0%, 5%, 1);
+  min-height: 100vh;
+}
+
+#container {
+  width: 100%;
+  max-width: 400px;
+  background-color: hsla(0, 0%, 3%, 0.945);
+  border: 2px solid;
+  border-radius: 8px;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+#displayResult {
+  width: 100%;
+  overflow: hidden;
+  padding: 1em;
+  font-size: 2.5em;
+  background-color: hsla(0, 0%, 3%, 0.825);
+  color: white;
+  box-sizing: border-box;
+  text-align: right;
+}
+
+#cal-btns {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  padding: 10px 0;
+}
+
+button {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  border-radius: 50%;
+  border: none;
+  background-color: hsla(0, 0%, 0%, 0.726);
+  color: white;
+  font-size: 1.5em;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+#cal-btns .special-operators {
+  background-color: rgb(241, 160, 9);
+}
+#cal-btns .special-operators:hover {
+  background-color: rgb(252, 183, 26);
+}
+button:hover {
+  background-color: hsla(0, 0%, 0%, 0.184);
+}
+button:active {
+  background-color: hsla(0, 0%, 0%, 0.8);
+}
+
+@media (max-width: 500px) {
+  #displayResult {
+    font-size: 2em;
+    padding: 15px;
+  }
+
+  button {
+    font-size: 1.2em;
+  }
+}
+
+@media (min-width: 700px) {
+  #displayResult {
+    font-size: 3em;
+  }
+
+  button {
+    font-size: 2em;
+  }
+}
